@@ -1,3 +1,21 @@
+- student_name: Arthur Estefanato Lopes
+  project: B.Sc. Project
+  categories: "Lifelong Learning, Sparse Mixture of Experts"
+  project_url: ""
+  student_url: ""
+  description: "Avaliação se a arquitetura modular de SMoE era benéfica para lifelong learning."
+  year: "2026"
+  picture: ""
+
+- student_name: Lucas Ferreira Salatiel
+  project: B.Sc. Project
+  categories: "Lifelong Learning, FuzzyART, E-PNN"
+  project_url: ""
+  student_url: ""
+  description: "Avaliação se o inductives bias de FuzzyART e E-PNN  arquiteturas são benéficos para lifelong learning."
+  year: "2026"
+  picture: ""
+
 - student_name: Gabriel Gatti da Silva
   project: B.Sc. Project
   categories: "Object Detection"
