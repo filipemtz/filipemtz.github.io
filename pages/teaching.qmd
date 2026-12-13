@@ -4,10 +4,20 @@ title: Teaching
 
 My lectures covers artificial intelligence and neural networks, programming  (algorithms and data structures, object-oriented development, and software design), introduction to game development, databases.
 
+### 2026/2
+
+- UFES > Ciência e Engenharia da Computação > Bancos de Dados
+- UFES > Estatística > Bancos de Dados
+
+### 2026/1
+
+- UFES > Ciência e Engenharia da Computação > Estruturas de Dados
+- UFES > Ciência e Engenharia da Computação > Tópicos em Tecnologia e Inovação: Redes Neurais Artificiais
+
 ### 2025/2
 
 - UFES > Ciência e Engenharia da Computação > Programação Orientada a Objetos.
-- UFES > Ciência e Engenharia da Computação > Tópicos em Tecnologia e Inovação: Redes Neurais Artificiais.
+- UFES > Ciência e Engenharia da Computação > Tópicos em Tecnologia e Inovação: Redes Neurais Artificiais
 
 ### 2025/1
 

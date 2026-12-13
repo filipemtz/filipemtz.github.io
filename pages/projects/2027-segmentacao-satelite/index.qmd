@@ -1,0 +1,26 @@
+---
+title: "Fapes PPP/2026"
+description: "Foundational Models para Apoiar o Mapeamento de Uso e Cobertura da Terra em Imagens de Sensoriamento Remoto: Aplicações ao Cadastro Ambiental Rural no Espírito Santo"
+date: "2026/12/31"
+image: "capa-fapes-ppp.png"
+author:
+    - "Filipe Mutz"
+categories:
+    - lab
+    - research
+---
+
+**Duração:** 04/01/2027 a 31/12/2028
+
+**Edital:**  [FAPES nº 24/2026 Primeiros Projetos de Pesquisa](https://fapes.es.gov.br/media/Editais/Edital%20Fapes%2024-2026%20PPP-ES.pdf?v=1787934862000)
+
+**Resultado da Seleção:** [Veja o documento](https://fapes.es.gov.br/media/Portif%C3%B3lios/edital_24_2026_-_primeiros_projetos_de_pesquisa_resultado_final_da_selecao.pdf?v=1797012335000).
+
+---
+
+![Exemplos de imagens de satélite e respectivas máscaras no dataset IntegraCAR-LULC](segmentacao-com-classes.png)
+
+O objetivo geral deste trabalho é construir um sistema baseado em *foundational models* para mapeamento de uso e cobertura da terra em imagens de sensoriamento remoto para apoio à gestão do cadastro ambiental rural no Espírito Santo.
+
+Serão utilizadas dados da base [IntegraCAR-LULC](https://huggingface.co/collections/laicsiifes/datasets-for-land-use-land-cover) e serão estudados modelos de segmentação semântica baseados em *Vision Transformers*, *Vision Language Models* (VLMs) capazes de segmentação guiada por linguagem/open-vocabulary, *fine-tuning* eficiente para o domínio de sensoriamento remoto e aumento de dados dirigido a classes raras.
+

@@ -1,3 +1,21 @@
+- student_name: Eduardo Marchese Perim
+  project: B.Sc. Project
+  categories: "Optical Character Recognition - OCR, Document Intelligence"
+  project_url: ""
+  student_url: ""
+  description: "Comparação de Pipelines baseados em Aprendizado de Máquina para Extração de Informações de Documentos Textuais"
+  year: "2026"
+  picture: ""
+
+- student_name: Guilherme Dayrell Cruz Soares
+  project: B.Sc. Project
+  categories: "Business Process Automation with LLMs"
+  project_url: ""
+  student_url: ""
+  description: "Otimização do Processo de Matrícula via Extração Multimodal de Informações e Validação Automatizada de Documentos"
+  year: "2026"
+  picture: ""
+
 - student_name: Arthur Estefanato Lopes
   project: B.Sc. Project
   categories: "Lifelong Learning, Sparse Mixture of Experts"
@@ -117,7 +135,7 @@
 
 - student_name: Giseli Siqueira
   project: B.Sc. Project
-  categories: "Wearables"
+  categories: "Health Monitoring, Wearable Devices"
   project_url: ""
   student_url: ""
   description: ""
