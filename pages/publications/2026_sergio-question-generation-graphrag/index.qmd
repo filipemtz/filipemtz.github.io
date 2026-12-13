@@ -3,14 +3,17 @@ title: "Automatic Multi-Hop Question Generation Based on GraphRAG"
 date: 2026-11-15
 author: ["Sérgio Silva Mucciaccia", "Letícia C. Navarro", "Guilherme Goes Zanetti",   "Filipe Mutz", "Thiago M. Paixão", "Alberto F. De Souza", "Claudine S. Badue", "Thiago Oliveira-Santos"]
 categories: ["Question Generation", "GraphRAG", "LLM"]
-url_source:
+url_source: https://link.springer.com/article/10.1007/s00521-026-12736-2
 url_preprint:
+image: "capa-sergio.png"
 journ: "Neural Computing and Applications"
 year: 2026
 ---
 
-*Link to the paper is coming soon!*
+Check out the [paper](https://link.springer.com/article/10.1007/s00521-026-12736-2)!
 
 ## Abstract
 
-coming soon.
+We present a GraphRAG-based framework for multi-hop question generation (MHQG) that mitigates "short-cut" solutions by composing questions from verified single-hop relations extracted from a knowledge graph.The system indexes a corpus into entities and relations; induces reusable question structures with controllablestructure–frequency policies; synthesizes questions bottom–up by first drafting single-hop items and then com-posing them; and applies a graph-aware self-review method to detect underspecification and suppress shortcuts.An automatic evaluator searches admissible answer paths, quantifies single-hop ambiguity while enforcingglobal path uniqueness, and surfaces strong distractors. Across MuSiQue, HotpotQA, and WikiHop, the evalu-ator attains 89–95% balanced accuracy with low variance, and ablations show the importance of compositionand graph grounding: prompting directly from context yields 21.3% valid multi-hop questions versus 91.4% forthe full system. This graph-grounded pipeline offers a principled route to generating, auditing, and evaluatingmulti-hop questions that require connected reasoning.
+
+![](overview-sergio.png)
